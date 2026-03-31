@@ -21,14 +21,83 @@
 .row {
   display: flex;
   justify-content: space-between;
-  margin: 8px 0;
+  gap: 10px;
+  margin: 8px auto;
   max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  flex-wrap: wrap; /* important */
 }
-
 .row span {
   width: 25%;
+}
+        /* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  body {
+    padding-bottom: 160px; /* more space for cart */
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  header {
+    padding: 10px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    padding: 8px;
+  }
+
+  .item {
+    flex-direction: column; /* stack items */
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .price {
+    font-size: 1rem;
+  }
+
+  .add-btn {
+    width: 100%; /* full width button */
+    padding: 10px;
+  }
+    .add-btn {
+  min-height: 40px;
+  font-size: 1rem;
+}
+
+  /* Cart mobile fix */
+  .cart-content {
+    max-height: 300px;
+    padding: 10px;
+  }
+
+  .checkout-btn {
+    font-size: 1rem;
+    padding: 12px;
+  }
+
+  /* Lieferpreise fix */
+  .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .row span {
+    width: 100%;
+    text-align: center;
+  }
 }
         :root { --primary: #1b3d23; --secondary: #f4f4f4; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: #fff; color: #000000; padding-bottom: 120px; }
